@@ -27,7 +27,7 @@ export const personalData = {
   stats: [
     { label: "Engineering GPA", value: "3.55" },
     { label: "Accredited Certs", value: "9+ Verified" },
-    { label: "AI & ML Systems", value: "11+ Shipped" },
+    { label: "AI & ML Systems", value: "12+ Shipped" },
     { label: "Core Stacks", value: "GenAI & Vision" }
   ]
 };
@@ -105,6 +105,29 @@ export const projects = [
     github: "https://github.com/saadtamer/careos",
     demo: "http://careos.uaenorth.cloudapp.azure.com/#",
     metrics: "Live on Azure · 4 AI Agents · ZaWolf.AI Diploma"
+  },
+  {
+    id: "supportai-hub-depi",
+    title: "SupportAI Hub — Agentic Support Triage & Dynamic RAG",
+    badge: "DEPI Capstone Project · Live on Vercel",
+    category: "AI Agents & Automation",
+    year: "2026",
+    image: "/projects/supportai-hub-portal.png",
+    secondaryImage: "/projects/supportai-hub-roadmap.png",
+    tertiaryImage: "/projects/supportai-hub-inbox.png",
+    quaternaryImage: "/projects/supportai-hub-rag.png",
+    summary: "End-to-end bilingual (AR/EN) agentic AI customer support SaaS platform with PGVector Dynamic RAG, 3 n8n workflows, HITL guardrails, and automated RTL Gmail resolution.",
+    description: "Built as the DEPI AI & Automation Program Capstone Project (#04 · Group 3). SupportAI Hub is a 100% self-hosted bilingual customer support platform that separates instant RAG-powered live AI chat from formal escalated support tickets, enforces three testable ethics & security guardrails (no financial promises, prompt-injection defense, and PII masking), and delivers branded RTL Arabic/English HTML resolution emails via Gmail OAuth2.",
+    highlights: [
+      "3 n8n agentic workflows: Intake & Triage with Gemini Classifier, Dynamic RAG Knowledge Base Upload (gemini-embedding-001 + PostgreSQL 16 pgvector), and 30-Min SLA & Error Handler.",
+      "Strict role isolation between the Customer Portal (Live AI Chat + ticket lookup) and the Admin HITL Inbox (Approve / Edit / Auto-Reject + live monitoring charts & audit logs).",
+      "Three testable security & ethics guardrails blocking unauthorized financial promises, defending against prompt injection, and masking PII automatically.",
+      "Automated branded RTL Arabic/English HTML email delivery via Gmail OAuth2 with live deployment on Vercel."
+    ],
+    stack: ["React 19", "Vite", "Tailwind CSS v4", "n8n", "Google Gemini", "PostgreSQL 16", "pgvector", "Gmail OAuth2", "Docker", "Vercel"],
+    github: "https://github.com/saadtamer/SupportAI-Hub-DEPI-Capstone",
+    demo: "https://support-ai-hub-depi-capstone.vercel.app/",
+    metrics: "DEPI Capstone · 3 n8n Workflows · Live on Vercel"
   },
   {
     id: "mediverse",
@@ -312,12 +335,12 @@ export const experience = [
     role: "AI Automation Trainee — N8N Professional Track",
     company: "Digital Egypt Pioneers Initiative (DEPI)",
     companyNote: "Ministry of Communications & Information Technology",
-    period: "Jul 2026 – Present",
+    period: "Jul 2026 – Dec 2026",
     location: "Egypt",
     highlights: [
-      "Undergoing intensive practical training in building agentic AI automation workflows using n8n.",
-      "Orchestrating autonomous AI agents, conversation memory engines, and API-driven enterprise pipelines.",
-      "Deployed automated customer intelligence, document retrieval, and multi-LLM routing systems."
+      "Completed intensive practical training in building production agentic AI automation workflows using n8n, Google Gemini, and PostgreSQL/pgvector.",
+      "Delivered the DEPI Capstone Project (SupportAI Hub) — a bilingual AR/EN customer support SaaS platform with 3 n8n workflows, Dynamic RAG, HITL review inbox, ethics guardrails, and automated RTL Gmail notifications.",
+      "Deployed automated customer intelligence, document retrieval, and multi-LLM routing pipelines live on Vercel and Docker."
     ]
   },
   {
