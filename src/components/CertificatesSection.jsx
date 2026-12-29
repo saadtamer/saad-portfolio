@@ -38,7 +38,7 @@ export default function CertificatesSection() {
             </h2>
           </div>
           <p className="text-white/60 max-w-md text-sm md:text-base leading-relaxed">
-            Verified academic, industrial, and global training from Huawei, NTI, Coursera, IBM, and DeepLearning.AI.
+            Verified academic, industrial, and global training from ZaWolf.AI, Huawei, NTI, Coursera, IBM, and DeepLearning.AI.
           </p>
         </div>
 

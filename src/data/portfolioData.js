@@ -26,8 +26,8 @@ export const personalData = {
   ],
   stats: [
     { label: "Engineering GPA", value: "3.55" },
-    { label: "Accredited Certs", value: "8+ Verified" },
-    { label: "AI & ML Systems", value: "10+ Shipped" },
+    { label: "Accredited Certs", value: "9+ Verified" },
+    { label: "AI & ML Systems", value: "11+ Shipped" },
     { label: "Core Stacks", value: "GenAI & Vision" }
   ]
 };
@@ -86,6 +86,26 @@ export const expertiseAreas = [
 ];
 
 export const projects = [
+  {
+    id: "careos",
+    title: "CareOS — Enterprise Healthcare Operations & Clinical AI",
+    badge: "ZaWolf.AI Capstone · Live on Azure",
+    category: "Full-Stack AI & Healthcare",
+    year: "2026",
+    image: "/certificates/zawolf-ai-diploma.jpg",
+    summary: "Enterprise bilingual (EN/AR) healthcare platform uniting Grounded Clinical RAG, Bilingual OCR, 4 autonomous AI agents, printable QR prescriptions, and an Egyptian neural voice assistant.",
+    description: "Built and deployed live on Azure Cloud as the capstone system of the ZaWolf.AI Professional AI Diploma (AI Specialist Track, 110 hours). CareOS delivers full multi-tenant role dashboards (Doctor, Nurse, Admin, Billing, Patient, and Visitor Sandbox), Google OAuth with admin analytics, real-time staff-patient messaging, appointment scheduling, digital QR prescriptions, bilingual Arabic/English OCR with human-in-the-loop clinician review, 384-dim Clinical RAG, 4 autonomous AI agents, and an Egyptian colloquial voice assistant (Mohammed & Mariam) with automatic TTS fallback.",
+    highlights: [
+      "Live Azure deployment with interactive Visitor & Role Sandboxes, Google OAuth sign-in, and real-time Admin Dashboard analytics.",
+      "4 Autonomous AI Agents (Booking, Follow-up, Orchestrator, Clinical Extractor) plus landing-page and per-user LLM chatbots.",
+      "Authentic Egyptian Voice Assistant (Mohammed & Mariam) with automatic Google TTS fallback, plus Telegram automated patient follow-up.",
+      "Bilingual Arabic/English Clinical OCR, clinician-approved Grounded Clinical RAG (SentenceTransformers + pgvector), and printable QR prescriptions."
+    ],
+    stack: ["FastAPI", "React 19", "TypeScript", "Clinical RAG", "4 AI Agents", "Bilingual OCR", "Egyptian Voice AI", "PostgreSQL / pgvector", "Azure Cloud", "Docker"],
+    github: "https://github.com/saadtamer/careos",
+    demo: "http://careos.uaenorth.cloudapp.azure.com/#",
+    metrics: "Live on Azure · 4 AI Agents · ZaWolf.AI Diploma"
+  },
   {
     id: "mediverse",
     title: "MediVerse — AI-Powered Healthcare",
@@ -276,15 +296,16 @@ export const projects = [
 
 export const experience = [
   {
-    role: "AI Engineer & Machine Learning Engineering Intern",
+    role: "AI Engineer & Machine Learning Engineering Intern (AI Specialist Track)",
     company: "ZAWOLF.AI — SEG Investment Holding",
-    companyNote: "UAE · Turkey · Egypt",
-    period: "Aug 2026 – Oct 2026",
-    location: "Egypt",
+    companyNote: "UAE · Turkey · Egypt · 110h Professional AI Diploma",
+    period: "Aug 2026 – Dec 2026",
+    location: "Egypt (Offline / Practical)",
     highlights: [
-      "Contributed to enterprise AI and machine learning initiatives at an investment holding company overseeing cross-border subsidiaries.",
-      "Executed data preprocessing, feature engineering, and predictive model evaluation workflows on real-world financial and operational datasets.",
-      "Prototyped AI-driven solutions supporting strategic operational decision-making."
+      "Completed the intensive 110-hour Advanced AI Specialist Track (ZaWolf.AI Professional AI Diploma, Cert. ZAW-AI-R2-0019) alongside hands-on enterprise AI engineering internship at SEG Investment Holding.",
+      "Engineered and deployed CareOS live on Azure Cloud — a full-stack bilingual (EN/AR) healthcare operations platform featuring 4 autonomous AI agents, Grounded Clinical RAG, and Bilingual Clinical OCR.",
+      "Built an authentic Egyptian colloquial voice assistant (Mohammed & Mariam) with automatic TTS failover, real-time staff-patient messaging, printable QR prescriptions, and Google OAuth admin analytics.",
+      "Delivered production-ready multimodal medical document processing pipelines, FastAPI microservices, React 19 role dashboards, and Dockerized deployments."
     ]
   },
   {
@@ -337,6 +358,20 @@ export const experience = [
 ];
 
 export const certifications = [
+  {
+    id: "cert-zawolf-ai-diploma",
+    title: "Professional AI Diploma — AI Specialist Track",
+    issuer: "ZaWolf.AI Training Program",
+    issuerBadge: "110 Hours · Advanced",
+    category: "AI & Machine Learning",
+    date: "Dec 2026",
+    skills: ["Clinical RAG", "Multi-Agent AI", "Bilingual OCR", "Voice AI", "FastAPI & React", "Azure Deployment"],
+    description: "Awarded upon successful completion of 110 practical offline training hours in the Advanced AI Specialist Track (Certificate No. ZAW-AI-R2-0019), culminating in the live Azure deployment of the CareOS Enterprise Healthcare AI Platform.",
+    credentialUrl: "https://github.com/saadtamer/careos",
+    image: "/certificates/zawolf-ai-diploma.jpg",
+    verified: true,
+    studentId: "ZAW-AI-R2-0019"
+  },
   {
     id: "cert-nti-cv",
     title: "Deep Learning for Computer Vision",
