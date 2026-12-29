@@ -92,7 +92,10 @@ export const projects = [
     badge: "ZaWolf.AI Capstone · Live on Azure",
     category: "Full-Stack AI & Healthcare",
     year: "2026",
-    image: "/certificates/zawolf-ai-diploma.jpg",
+    image: "/projects/careos-landing.png",
+    secondaryImage: "/projects/careos-doctor-dashboard.png",
+    tertiaryImage: "/projects/careos-ocr-documents.png",
+    quaternaryImage: "/projects/careos-admin-analytics.png",
     summary: "Enterprise bilingual (EN/AR) healthcare platform uniting Grounded Clinical RAG, Bilingual OCR, 4 autonomous AI agents, printable QR prescriptions, and an Egyptian neural voice assistant.",
     description: "Built and deployed live on Azure Cloud as the capstone system of the ZaWolf.AI Professional AI Diploma (AI Specialist Track, 110 hours). CareOS delivers full multi-tenant role dashboards (Doctor, Nurse, Admin, Billing, Patient, and Visitor Sandbox), Google OAuth with admin analytics, real-time staff-patient messaging, appointment scheduling, digital QR prescriptions, bilingual Arabic/English OCR with human-in-the-loop clinician review, 384-dim Clinical RAG, 4 autonomous AI agents, and an Egyptian colloquial voice assistant (Mohammed & Mariam) with automatic TTS fallback.",
     highlights: [
